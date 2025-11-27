@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>ООО ЖБК-1 - Керамическая плитка и керамогранит в Новом Уренгое | Каталог</title>
+    <meta name="description" content="ООО ЖБК-1 — качественная плитка, керамогранит и мозаика в Новом Уренгое. Широкий ассортимент. Доставка и профессиональная консультация. Уточняйте цены по email">
+    <meta name="keywords" content="плитка Новый Уренгой, керамогранит, мозаика, керамическая плитка, плитка для ванной, плитка для кухни, плитка ЯНАО">
+    <meta name="author" content="ООО ЖБК-1">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Russian">
+    <meta name="revisit-after" content="7 days">
+    
+    <!-- Яндекс.Вебмастер -->
+    <meta name="yandex-verification" content="ваш-код-верификации">
+    
+    <!-- Open Graph для социальных сетей -->
+    <meta property="og:title" content="ООО ЖБК-1 - Качественная плитка в Новом Уренгое">
+    <meta property="og:description" content="Широкий ассортимент керамической плитки, керамогранита и мозаики. Доставка по Новому Уренгою и ЯНАО.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ваш-сайт.ru">
+    <meta property="og:image" content="https://ваш-сайт.ru/static/og-image.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="ООО ЖБК-1">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ООО ЖБК-1 - Качественная плитка в Новом Уренгое">
+    <meta name="twitter:description" content="Широкий ассортимент плитки с доставкой по ЯНАО">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ваш-сайт.ru">
+    
+    <!-- Структурированные данные Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "ООО ЖБК-1",
+      "description": "Продажа качественной плитки, керамогранита и мозаики",
+      "url": "https://ваш-сайт.ru",
+      "telephone": "+79004000337",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Алексея Маресьева, 3",
+        "addressLocality": "Новый Уренгой",
+        "addressRegion": "ЯНАО",
+        "addressCountry": "RU"
+      },
+      "openingHours": "Mo-Su 09:00-21:00",
+      "image": "https://ваш-сайт.ru/static/logo.jpg"
+    }
+    </script>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="#home" class="logo-link">
+                        <div class="logo-icon">🧱</div>
+                        <div class="logo-text">
+                            <span class="logo-title">ООО ЖБК-1</span>
+                            <span class="logo-subtitle">Качественная плитка</span>
+                        </div>
+                    </a>
+                </div>
+                <nav class="nav" role="navigation" aria-label="Основная навигация">
+                    <a href="#home" class="nav-link" aria-label="Главная страница">Главная</a>
+                    <a href="#products" class="nav-link" aria-label="Каталог товаров">Каталог</a>
+                    <a href="#contact" class="nav-link" aria-label="Контакты">Контакты</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Качественная плитка для вашего дома</h2>
+                <p class="hero-subtitle">Широкий ассортимент керамической плитки от ведущих производителей</p>
+                <a href="#products" class="btn btn-primary">Перейти в каталог</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products" aria-labelledby="catalog-title">
+        <div class="container">
+            <h2 class="section-title" id="catalog-title">Наш каталог</h2>
+            
+            <!-- Каталог товаров -->
+            <div class="products-grid" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem;">
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/katuska.jpg') }}" alt="Катушка"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">Катушка</h3>
+                            <p class="product-description">Высота 80мм. 1м² = 36 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Катушка">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/kirpich-200x100x70.jpg') }}" alt="Кирпич 200×100×70"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">Кирпич 200×100×70</h3>
+                            <p class="product-description">1м² = 50 шт. Серый, коричневый, красный, зеленый.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Кирпич 200×100×70">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/kirpich-200x100x80.jpg') }}" alt="Кирпич 200×100×80"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">Кирпич 200×100×80</h3>
+                            <p class="product-description">1м² = 50 шт. Серый, коричневый, красный, зеленый.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Кирпич 200×100×80">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/gazonnaya-reshetka.jpg') }}" alt="Газонная решетка"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">Газонная решетка</h3>
+                            <p class="product-description">285×255×80. 1м² = 10 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Газонная решетка">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/6k7.jpg') }}" alt="6К7"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">6К7</h3>
+                            <p class="product-description">500×500×7. 1м² = 4 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="6К7">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/volna.jpg') }}" alt="Волна"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибропресс</div>
+                            <h3 class="product-name">Волна</h3>
+                            <p class="product-description">243×130×70. 1м² = 40 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Волна">Узнать цену</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/kaliforniya.jpg') }}" alt="Калифорния"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибролитье</div>
+                            <h3 class="product-name">Калифорния</h3>
+                            <p class="product-description">300×300×30. 1м² = 11 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Калифорния">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/tuchka.jpg') }}" alt="Тучка"></div>
+                        <div class="product-info">
+                            <div class="product-category">Вибролитье</div>
+                            <h3 class="product-name">Тучка</h3>
+                            <p class="product-description">300×300×30. 1м² = 11 шт. Серый, цветной.</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Тучка">Узнать цену</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image"><img src="{{ url_for('static', filename='images/dorozhnyy-bordyur.jpg') }}" alt="Дорожный бордюр"></div>
+                        <div class="product-info">
+                            <div class="product-category">Бордюр</div>
+                            <h3 class="product-name">Дорожный бордюр</h3>
+                            <p class="product-description">1000×300×150 (Вибропресс)</p>
+                            <div class="product-price">Уточняйте цену по email</div>
+                            <a href="#contact-form" class="add-to-cart" data-product="Дорожный бордюр">Узнать цену</a>
+                        </div>
+                    </div>
+                    
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+            <h2 class="section-title" id="contact-title">Контакты</h2>
+            
+            <!-- Flash Messages -->
+            {% if messages %}
+                <div class="flash-messages">
+                    {% for category, message in messages %}
+                        <div class="flash-message flash-{{ category }}">
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+            
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" id="contact-form">
+                    <h3 class="form-title">Уточнить цену</h3>
+                    <form action="{{ url_for('contact') }}" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Имя <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 (900) 123-45-67">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.ru">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="product">Интересует товар</label>
+                            <select id="product" name="product">
+                                <option value="">Выберите товар (необязательно)</option>
+                                <option value="Катушка">Катушка</option>
+                                <option value="Кирпич 200×100×70">Кирпич 200×100×70</option>
+                                <option value="Кирпич 200×100×80">Кирпич 200×100×80</option>
+                                <option value="Газонная решетка">Газонная решетка</option>
+                                <option value="6К7">6К7</option>
+                                <option value="Волна">Волна</option>
+                                <option value="Калифорния">Калифорния</option>
+                                <option value="Тучка">Тучка</option>
+                                <option value="Дорожный бордюр">Дорожный бордюр</option>
+                                <option value="Другое">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение <span class="required">*</span></label>
+                            <textarea id="message" name="message" required rows="5" placeholder="Напишите ваш вопрос или укажите количество необходимого товара"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">Отправить запрос</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📞 Телефон</h3>
+                        <p><a href="tel:+79004000337">7 900 400-03-37</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p><a href="mailto:Hartar@mail.ru">Hartar@mail.ru</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📍 Адрес</h3>
+                        <p>ЯНАО, г. Новый Уренгой, ул. Алексея Маресьева, 3</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕐 Часы работы</h3>
+                        <p>Пн-Вс: 9:00 - 21:00</p>
+                    </div>
+                    <div class="contact-item map-wrapper">
+                        <h3>🗺️ Мы на карте</h3>
+                        <div id="map" style="width: 100%; height: 400px; border-radius: 10px; margin-top: 1rem;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp removed -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 ООО ЖБК-1. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Инициализация Яндекс.Карты
+        ymaps.ready(function() {
+            var myMap = new ymaps.Map('map', {
+                center: [66.0833, 76.6333], // Координаты Нового Уренгоя
+                zoom: 15
+            });
+
+            // Добавляем метку
+            var myPlacemark = new ymaps.Placemark([66.0833, 76.6333], {
+                balloonContent: '<strong>ООО ЖБК-1</strong><br>ул. Алексея Маресьева, 3'
+            }, {
+                preset: 'islands#blueHomeIcon'
+            });
+
+            myMap.geoObjects.add(myPlacemark);
+        });
+        // Функция для выбора товара в форме
+        function selectProductInForm(productName) {
+            const productSelect = document.getElementById('product');
+            if (productSelect && productName) {
+                // Ищем опцию с нужным значением
+                const options = productSelect.options;
+                for (let i = 0; i < options.length; i++) {
+                    if (options[i].value === productName) {
+                        productSelect.value = productName;
+                        // Добавляем класс для визуальной подсветки
+                        productSelect.classList.add('product-selected');
+                        // Убираем класс через 2 секунды
+                        setTimeout(function() {
+                            productSelect.classList.remove('product-selected');
+                        }, 2000);
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
+
+        // Функция для прокрутки к форме
+        function scrollToForm() {
+            const formElement = document.getElementById('contact-form');
+            if (formElement) {
+                formElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+
+        // Автоматический выбор товара при переходе по ссылке из карточки товара
+        document.addEventListener('DOMContentLoaded', function() {
+            // Обработка клика на кнопки "Узнать цену"
+            const priceButtons = document.querySelectorAll('.add-to-cart[data-product]');
+            priceButtons.forEach(function(button) {
+                button.addEventListener('click', function(e) {
+                    const productName = this.getAttribute('data-product');
+                    if (productName) {
+                        // Сохраняем название товара в sessionStorage (работает только в текущей сессии)
+                        sessionStorage.setItem('selectedProduct', productName);
+                        
+                        // Сразу выбираем товар в форме (даже если форма еще не видна)
+                        selectProductInForm(productName);
+                        
+                        // Прокручиваем к форме
+                        setTimeout(function() {
+                            scrollToForm();
+                        }, 100);
+                    }
+                });
+            });
+
+            // Автоматический выбор товара в форме при загрузке страницы
+            const productSelect = document.getElementById('product');
+            if (productSelect) {
+                const selectedProduct = sessionStorage.getItem('selectedProduct');
+                if (selectedProduct) {
+                    // Если мы уже на странице с якорем #contact-form, выбираем товар сразу
+                    if (window.location.hash === '#contact-form') {
+                        setTimeout(function() {
+                            selectProductInForm(selectedProduct);
+                            scrollToForm();
+                        }, 300);
+                    } else {
+                        // Иначе ждем перехода к форме
+                        selectProductInForm(selectedProduct);
+                    }
+                }
+            }
+
+            // Обработка изменения hash в URL (для случаев, когда пользователь переходит по ссылке)
+            window.addEventListener('hashchange', function() {
+                if (window.location.hash === '#contact-form') {
+                    setTimeout(function() {
+                        const selectedProduct = sessionStorage.getItem('selectedProduct');
+                        if (selectedProduct) {
+                            selectProductInForm(selectedProduct);
+                            scrollToForm();
+                        } else {
+                            scrollToForm();
+                        }
+                    }, 300);
+                }
+            });
+
+            // Обработка якоря в URL при первой загрузке
+            if (window.location.hash === '#contact-form') {
+                setTimeout(function() {
+                    const selectedProduct = sessionStorage.getItem('selectedProduct');
+                    if (selectedProduct) {
+                        selectProductInForm(selectedProduct);
+                    }
+                    scrollToForm();
+                }, 300);
+            }
+        });
+    </script>
+</body>
+</html>
+
